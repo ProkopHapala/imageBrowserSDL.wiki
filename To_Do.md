@@ -2,7 +2,7 @@
 
 * **Dowsampling**
 
-```c++   
+```python   
 for each pixel p from original image: 
      find nearest pixel p00,p01,p10,p11
      dx = (p.x - p00.x)/xstep; mx = 1 - dx;
